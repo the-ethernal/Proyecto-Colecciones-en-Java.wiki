@@ -1,1 +1,1 @@
-![](https://github.com/TheQuetz/Proyecto-Colecciones-en-Java/blob/main/images/1.gif)![https://gfycat.com/evilactivebluegill](https://gfycat.com/evilactivebluegill)
+![](https://github.com/TheQuetz/Proyecto-Colecciones-en-Java/blob/main/images/1.gif =250x250)
