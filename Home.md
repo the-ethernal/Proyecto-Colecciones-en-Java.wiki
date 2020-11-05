@@ -1,1 +1,1 @@
-Welcome to the Proyecto-Colecciones-en-Java wiki!
+### **Manual de usuario.**
