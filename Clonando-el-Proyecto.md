@@ -1,1 +1,1 @@
-<img src="https://github.com/TheQuetz/Proyecto-Colecciones-en-Java/blob/main/images/1.gif" width="250" height="250">
+<img src="https://github.com/TheQuetz/Proyecto-Colecciones-en-Java/blob/main/images/1.gif" width="600" height="350" align="center">
